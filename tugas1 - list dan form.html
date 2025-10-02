@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Daftar Belanja Kebutuhan Kucing</title>
+</head>
+<body>
+    <h2>Daftar Kebutuhan Kucing</h2>
+    <ul>
+        <li>Makanan Kucing (Dry Food)</li>
+        <li>Makanan Basah (Wet Food)</li>
+        <li>Pasir Kucing</li>
+        <li>Mainan Kucing</li>
+        <li>Tempat Tidur Kucing</li>
+        <li>Sisir Bulu</li>
+    </ul>
+
+    <h2>Form Pemesanan</h2>
+    <form>
+        <label for="nama">Nama Pembeli:</label><br>
+        <input type="text" id="nama" name="nama" required><br><br>
+
+        <label for="barang">Pilih Barang:</label><br>
+        <select id="barang" name="barang">
+            <option value="dryfood">Makanan Kucing (Dry Food)</option>
+            <option value="wetfood">Makanan Basah (Wet Food)</option>
+            <option value="pasir">Pasir Kucing</option>
+            <option value="mainan">Mainan Kucing</option>
+            <option value="tempat">Tempat Tidur Kucing</option>
+            <option value="sisir">Sisir Bulu</option>
+        </select><br><br>
+
+        <label for="jumlah">Jumlah:</label><br>
+        <input type="number" id="jumlah" name="jumlah" min="1" required><br><br>
+
+        <input type="submit" value="Pesan">
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>
